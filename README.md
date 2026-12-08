@@ -2,7 +2,7 @@
 
 
 <h2>Description</h2>
-This is a Linux lab activity to install linux network securiity applications used to capture and analyze network traffic, suricata using the "sudo" command. Demonstrating the installation, uninstall, and reinstall the application on the linux bash shell with also confirming that it has been installed correctly.
+This is a Linux lab activity to install linux network security applications used to capture and analyze network traffic, suricata using the "sudo" command. Demonstrating the installation, uninstall, and reinstall the application on the linux bash shell with also confirming that it has been installed correctly.
 <br />
 
 
